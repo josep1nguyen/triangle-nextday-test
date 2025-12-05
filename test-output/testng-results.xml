@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-04T17:38:40 ICT" name="Default suite" finished-at="2025-12-04T17:38:40 ICT" duration-ms="49">
+    <groups>
+    </groups>
+    <test started-at="2025-12-04T17:38:40 ICT" name="Default test" finished-at="2025-12-04T17:38:40 ICT" duration-ms="49">
+      <class name="nextday.NextDayWhiteBoxTest">
+        <test-method signature="testInvalidDayGreaterThanDaysInMonth()[pri:0, instance:nextday.NextDayWhiteBoxTest@12468a38]" started-at="2025-12-04T17:38:40 ICT" name="testInvalidDayGreaterThanDaysInMonth" finished-at="2025-12-04T17:38:40 ICT" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidDayGreaterThanDaysInMonth -->
+        <test-method signature="testInvalidDayLessThanOne()[pri:0, instance:nextday.NextDayWhiteBoxTest@12468a38]" started-at="2025-12-04T17:38:40 ICT" name="testInvalidDayLessThanOne" finished-at="2025-12-04T17:38:40 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidDayLessThanOne -->
+        <test-method signature="testInvalidYearZero()[pri:0, instance:nextday.NextDayWhiteBoxTest@12468a38]" started-at="2025-12-04T17:38:40 ICT" name="testInvalidYearZero" finished-at="2025-12-04T17:38:40 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidYearZero -->
+        <test-method signature="testLeapYearDivisibleBy400()[pri:0, instance:nextday.NextDayWhiteBoxTest@12468a38]" started-at="2025-12-04T17:38:40 ICT" name="testLeapYearDivisibleBy400" finished-at="2025-12-04T17:38:40 ICT" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLeapYearDivisibleBy400 -->
+        <test-method signature="testLeapYearDivisibleBy4Not100()[pri:0, instance:nextday.NextDayWhiteBoxTest@12468a38]" started-at="2025-12-04T17:38:40 ICT" name="testLeapYearDivisibleBy4Not100" finished-at="2025-12-04T17:38:40 ICT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLeapYearDivisibleBy4Not100 -->
+        <test-method signature="testNonLeapYearFebruaryEnd()[pri:0, instance:nextday.NextDayWhiteBoxTest@12468a38]" started-at="2025-12-04T17:38:40 ICT" name="testNonLeapYearFebruaryEnd" finished-at="2025-12-04T17:38:40 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNonLeapYearFebruaryEnd -->
+        <test-method signature="testYearDivisibleBy100ButNot400()[pri:0, instance:nextday.NextDayWhiteBoxTest@12468a38]" started-at="2025-12-04T17:38:40 ICT" name="testYearDivisibleBy100ButNot400" finished-at="2025-12-04T17:38:40 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testYearDivisibleBy100ButNot400 -->
+      </class> <!-- nextday.NextDayWhiteBoxTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

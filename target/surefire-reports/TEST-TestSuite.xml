@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="1.53" tests="60" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\Testing\triangle-nextday\target\test-classes;D:\Testing\triangle-nextday\target\classes;C:\Users\ADMIN\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\ADMIN\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\ADMIN\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\ADMIN\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\ADMIN\.m2\repository\org\apache\poi\poi-ooxml\5.5.0\poi-ooxml-5.5.0.jar;C:\Users\ADMIN\.m2\repository\org\apache\poi\poi\5.5.0\poi-5.5.0.jar;C:\Users\ADMIN\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\ADMIN\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\ADMIN\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\ADMIN\.m2\repository\org\apache\poi\poi-ooxml-lite\5.5.0\poi-ooxml-lite-5.5.0.jar;C:\Users\ADMIN\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\ADMIN\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\ADMIN\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\ADMIN\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\Users\ADMIN\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\ADMIN\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.3\log4j-api-2.24.3.jar;C:\Users\ADMIN\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Bangkok"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\ADMIN\AppData\Local\Temp\surefire6893587509719901031\surefirebooter-20251204173902666_3.jar C:\Users\ADMIN\AppData\Local\Temp\surefire6893587509719901031 2025-12-04T17-39-02_583-jvmRun1 surefire-20251204173902666_1tmp surefire_0-20251204173902666_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\Testing\triangle-nextday\target\test-classes;D:\Testing\triangle-nextday\target\classes;C:\Users\ADMIN\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\ADMIN\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\ADMIN\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\ADMIN\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\ADMIN\.m2\repository\org\apache\poi\poi-ooxml\5.5.0\poi-ooxml-5.5.0.jar;C:\Users\ADMIN\.m2\repository\org\apache\poi\poi\5.5.0\poi-5.5.0.jar;C:\Users\ADMIN\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\ADMIN\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\ADMIN\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\ADMIN\.m2\repository\org\apache\poi\poi-ooxml-lite\5.5.0\poi-ooxml-lite-5.5.0.jar;C:\Users\ADMIN\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\ADMIN\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\ADMIN\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\ADMIN\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\Users\ADMIN\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\ADMIN\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.3\log4j-api-2.24.3.jar;C:\Users\ADMIN\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\ADMIN"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\Testing\triangle-nextday"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\ADMIN\AppData\Local\Temp\surefire6893587509719901031\surefirebooter-20251204173902666_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.4+8-LTS-274"/>
+    <property name="user.name" value="ADMIN"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\ADMIN\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\ADMIN\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.4"/>
+    <property name="user.dir" value="D:\Testing\triangle-nextday"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Program Files/Java/jdk-21/bin/server;C:/Program Files/Java/jdk-21/bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\bin;C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.9\libnvvp;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Java\jdk-21\bin;C:\Program Files\VisualSVN Server\bin;C:\Program Files\TortoiseSVN\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\Nsight Compute 2025.2.1\;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files\nodejs\;C:\Program Files (x86)\ZeroTier\One\;C:\Program Files\Cloudflare\Cloudflare WARP\;C:\Users\ADMIN\AppData\Local\Programs\Python\Python310\Scripts\;C:\Users\ADMIN\AppData\Local\Programs\Python\Python310\;C:\Users\ADMIN\AppData\Local\Microsoft\WindowsApps;C:\mingw64\bin;C:\Users\ADMIN\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\ADMIN\AppData\Roaming\npm;C:\WINDOWS\System32;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.4+8-LTS-274"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testNextDayBvaExcel[1, 0, 2024, Invalid](1)" classname="nextday.NextDayBvaFromExcelTest" time="0.007">
+    <system-out><![CDATA[2025-12-04T10:39:03.517610500Z main ERROR Log4j API could not find a logging provider.
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="testNextDayBvaExcel[0, 1, 2024, Invalid](2)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[32, 1, 2024, Invalid](3)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[31, 4, 2024, Invalid](4)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[29, 2, 2023, Invalid](5)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[30, 2, 2024, Invalid](6)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[15, 0, 2024, Invalid](7)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[10, 13, 2024, Invalid](8)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[31, 1, 2024, 01/02/2024](9)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[30, 4, 2024, 01/05/2024](10)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[30, 6, 2024, 01/07/2024](11)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[30, 9, 2024, 01/10/2024](12)" classname="nextday.NextDayBvaFromExcelTest" time="0.001"/>
+  <testcase name="testNextDayBvaExcel[30, 11, 2024, 01/12/2024](13)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[28, 2, 2023, 01/03/2023](14)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[29, 2, 2024, 01/03/2024](15)" classname="nextday.NextDayBvaFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[31, 7, 2024, 01/08/2024](1)" classname="nextday.NextDayCombFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[31, 8, 2024, 01/09/2024](2)" classname="nextday.NextDayCombFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[31, 12, 2023, 01/01/2024](1)" classname="nextday.NextDayDecFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[31, 12, 1999, 01/01/2000](2)" classname="nextday.NextDayDecFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[1, 1, 2024, 02/01/2024](1)" classname="nextday.NextDayEpFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[15, 1, 2024, 16/01/2024](2)" classname="nextday.NextDayEpFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[27, 2, 2023, 28/02/2023](3)" classname="nextday.NextDayEpFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[27, 2, 2024, 28/02/2024](4)" classname="nextday.NextDayEpFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[28, 2, 2024, 29/02/2024](5)" classname="nextday.NextDayEpFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[1, 3, 2024, 02/03/2024](6)" classname="nextday.NextDayEpFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[31, 3, 2024, 01/04/2024](7)" classname="nextday.NextDayEpFromExcelTest" time="0.0"/>
+  <testcase name="testNextDayBvaExcel[31, 5, 2024, 01/06/2024](8)" classname="nextday.NextDayEpFromExcelTest" time="0.001"/>
+  <testcase name="testInvalidDayGreaterThanDaysInMonth" classname="nextday.NextDayWhiteBoxTest" time="0.001"/>
+  <testcase name="testInvalidDayLessThanOne" classname="nextday.NextDayWhiteBoxTest" time="0.0"/>
+  <testcase name="testInvalidYearZero" classname="nextday.NextDayWhiteBoxTest" time="0.0"/>
+  <testcase name="testLeapYearDivisibleBy400" classname="nextday.NextDayWhiteBoxTest" time="0.001"/>
+  <testcase name="testLeapYearDivisibleBy4Not100" classname="nextday.NextDayWhiteBoxTest" time="0.0"/>
+  <testcase name="testNonLeapYearFebruaryEnd" classname="nextday.NextDayWhiteBoxTest" time="0.001"/>
+  <testcase name="testYearDivisibleBy100ButNot400" classname="nextday.NextDayWhiteBoxTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[0, 1, 1, INVALID](1)" classname="triangle.TriangleBvaFromExcelTest" time="0.001"/>
+  <testcase name="testTriangleBvaExcel[1, 0, 1, INVALID](2)" classname="triangle.TriangleBvaFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[1, 1, 0, INVALID](3)" classname="triangle.TriangleBvaFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[-1, 2, 3, INVALID](4)" classname="triangle.TriangleBvaFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[1, -1, 3, INVALID](5)" classname="triangle.TriangleBvaFromExcelTest" time="0.001"/>
+  <testcase name="testTriangleBvaExcel[1, 2, -1, INVALID](6)" classname="triangle.TriangleBvaFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[1, 2, 3, INVALID](7)" classname="triangle.TriangleBvaFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[2, 3, 5, INVALID](8)" classname="triangle.TriangleBvaFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[2, 3, 6, INVALID](9)" classname="triangle.TriangleBvaFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[6, 2, 3, INVALID](10)" classname="triangle.TriangleBvaFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[2, 6, 3, INVALID](11)" classname="triangle.TriangleBvaFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[1000, 1, 1, INVALID](12)" classname="triangle.TriangleBvaFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[2, 3, 10, INVALID](1)" classname="triangle.TriangleCombFromExcelTest" time="0.001"/>
+  <testcase name="testTriangleBvaExcel[50, 60, 70, SCALENE](2)" classname="triangle.TriangleCombFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[1, 2, 2, ISOSCELES](1)" classname="triangle.TriangleDecFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[2, 2, 4, INVALID](2)" classname="triangle.TriangleDecFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[1, 1, 1, EQUILATERAL](1)" classname="triangle.TriangleEpFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[10, 10, 10, EQUILATERAL](2)" classname="triangle.TriangleEpFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[2, 2, 3, ISOSCELES](3)" classname="triangle.TriangleEpFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[3, 4, 3, ISOSCELES](4)" classname="triangle.TriangleEpFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[4, 5, 5, ISOSCELES](5)" classname="triangle.TriangleEpFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[10, 10, 15, ISOSCELES](6)" classname="triangle.TriangleEpFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[2, 3, 4, SCALENE](7)" classname="triangle.TriangleEpFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[3, 4, 5, SCALENE](8)" classname="triangle.TriangleEpFromExcelTest" time="0.001"/>
+  <testcase name="testTriangleBvaExcel[5, 6, 7, SCALENE](9)" classname="triangle.TriangleEpFromExcelTest" time="0.0"/>
+  <testcase name="testTriangleBvaExcel[7, 10, 12, SCALENE](10)" classname="triangle.TriangleEpFromExcelTest" time="0.0"/>
+</testsuite>

@@ -1,0 +1,380 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>60/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Thu Dec 04 17:39:03 ICT 2025</td>
+</tr>
+<tr><td>Total time:</td><td>1 seconds (1061 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 2, 3, 5, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 1, 0, 1, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 29, 2, 2023, Invalid</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 2, 3, 6, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='nextday.NextDayWhiteBoxTest.testInvalidDayGreaterThanDaysInMonth()'><b>testInvalidDayGreaterThanDaysInMonth</b><br>Test class: nextday.NextDayWhiteBoxTest</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayWhiteBoxTest@31d0e481</td></tr>
+<tr>
+<td title='nextday.NextDayWhiteBoxTest.testNonLeapYearFebruaryEnd()'><b>testNonLeapYearFebruaryEnd</b><br>Test class: nextday.NextDayWhiteBoxTest</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayWhiteBoxTest@31d0e481</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 31, 4, 2024, Invalid</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='triangle.TriangleEpFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleEpFromExcelTest<br>Parameters: 3, 4, 5, SCALENE</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleEpFromExcelTest@626c44e7</td></tr>
+<tr>
+<td title='triangle.TriangleDecFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleDecFromExcelTest<br>Parameters: 2, 2, 4, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleDecFromExcelTest@542e560f</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: -1, 2, 3, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 1, 1, 0, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='nextday.NextDayEpFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayEpFromExcelTest<br>Parameters: 31, 3, 2024, 01/04/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayEpFromExcelTest@59252cb6</td></tr>
+<tr>
+<td title='nextday.NextDayDecFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayDecFromExcelTest<br>Parameters: 31, 12, 1999, 01/01/2000</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayDecFromExcelTest@6d9f7a80</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 30, 11, 2024, 01/12/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='nextday.NextDayDecFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayDecFromExcelTest<br>Parameters: 31, 12, 2023, 01/01/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayDecFromExcelTest@6d9f7a80</td></tr>
+<tr>
+<td title='triangle.TriangleDecFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleDecFromExcelTest<br>Parameters: 1, 2, 2, ISOSCELES</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleDecFromExcelTest@542e560f</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 32, 1, 2024, Invalid</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='triangle.TriangleEpFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleEpFromExcelTest<br>Parameters: 2, 2, 3, ISOSCELES</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleEpFromExcelTest@626c44e7</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 31, 1, 2024, 01/02/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='nextday.NextDayEpFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayEpFromExcelTest<br>Parameters: 31, 5, 2024, 01/06/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayEpFromExcelTest@59252cb6</td></tr>
+<tr>
+<td title='triangle.TriangleEpFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleEpFromExcelTest<br>Parameters: 3, 4, 3, ISOSCELES</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleEpFromExcelTest@626c44e7</td></tr>
+<tr>
+<td title='triangle.TriangleEpFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleEpFromExcelTest<br>Parameters: 5, 6, 7, SCALENE</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleEpFromExcelTest@626c44e7</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 1000, 1, 1, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 0, 1, 1, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='nextday.NextDayEpFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayEpFromExcelTest<br>Parameters: 28, 2, 2024, 29/02/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayEpFromExcelTest@59252cb6</td></tr>
+<tr>
+<td title='nextday.NextDayWhiteBoxTest.testInvalidDayLessThanOne()'><b>testInvalidDayLessThanOne</b><br>Test class: nextday.NextDayWhiteBoxTest</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayWhiteBoxTest@31d0e481</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 30, 9, 2024, 01/10/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 30, 4, 2024, 01/05/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='nextday.NextDayEpFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayEpFromExcelTest<br>Parameters: 27, 2, 2023, 28/02/2023</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayEpFromExcelTest@59252cb6</td></tr>
+<tr>
+<td title='nextday.NextDayEpFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayEpFromExcelTest<br>Parameters: 1, 3, 2024, 02/03/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayEpFromExcelTest@59252cb6</td></tr>
+<tr>
+<td title='nextday.NextDayCombFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayCombFromExcelTest<br>Parameters: 31, 7, 2024, 01/08/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayCombFromExcelTest@5ccbeb64</td></tr>
+<tr>
+<td title='nextday.NextDayWhiteBoxTest.testInvalidYearZero()'><b>testInvalidYearZero</b><br>Test class: nextday.NextDayWhiteBoxTest</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayWhiteBoxTest@31d0e481</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 2, 6, 3, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='nextday.NextDayWhiteBoxTest.testYearDivisibleBy100ButNot400()'><b>testYearDivisibleBy100ButNot400</b><br>Test class: nextday.NextDayWhiteBoxTest</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayWhiteBoxTest@31d0e481</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 10, 13, 2024, Invalid</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='triangle.TriangleEpFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleEpFromExcelTest<br>Parameters: 2, 3, 4, SCALENE</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleEpFromExcelTest@626c44e7</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 6, 2, 3, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='triangle.TriangleCombFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleCombFromExcelTest<br>Parameters: 2, 3, 10, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleCombFromExcelTest@241e8ea6</td></tr>
+<tr>
+<td title='triangle.TriangleCombFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleCombFromExcelTest<br>Parameters: 50, 60, 70, SCALENE</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleCombFromExcelTest@241e8ea6</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 1, 2, 3, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='nextday.NextDayEpFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayEpFromExcelTest<br>Parameters: 27, 2, 2024, 28/02/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayEpFromExcelTest@59252cb6</td></tr>
+<tr>
+<td title='nextday.NextDayWhiteBoxTest.testLeapYearDivisibleBy4Not100()'><b>testLeapYearDivisibleBy4Not100</b><br>Test class: nextday.NextDayWhiteBoxTest</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayWhiteBoxTest@31d0e481</td></tr>
+<tr>
+<td title='triangle.TriangleEpFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleEpFromExcelTest<br>Parameters: 7, 10, 12, SCALENE</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleEpFromExcelTest@626c44e7</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 1, 2, -1, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 29, 2, 2024, 01/03/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='nextday.NextDayCombFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayCombFromExcelTest<br>Parameters: 31, 8, 2024, 01/09/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayCombFromExcelTest@5ccbeb64</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 15, 0, 2024, Invalid</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 30, 6, 2024, 01/07/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='nextday.NextDayWhiteBoxTest.testLeapYearDivisibleBy400()'><b>testLeapYearDivisibleBy400</b><br>Test class: nextday.NextDayWhiteBoxTest</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayWhiteBoxTest@31d0e481</td></tr>
+<tr>
+<td title='triangle.TriangleEpFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleEpFromExcelTest<br>Parameters: 10, 10, 10, EQUILATERAL</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleEpFromExcelTest@626c44e7</td></tr>
+<tr>
+<td title='triangle.TriangleEpFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleEpFromExcelTest<br>Parameters: 10, 10, 15, ISOSCELES</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleEpFromExcelTest@626c44e7</td></tr>
+<tr>
+<td title='triangle.TriangleBvaFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleBvaFromExcelTest<br>Parameters: 1, -1, 3, INVALID</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleBvaFromExcelTest@3243b914</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 0, 1, 2024, Invalid</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 28, 2, 2023, 01/03/2023</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 1, 0, 2024, Invalid</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='nextday.NextDayBvaFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayBvaFromExcelTest<br>Parameters: 30, 2, 2024, Invalid</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayBvaFromExcelTest@5669c5fb</td></tr>
+<tr>
+<td title='triangle.TriangleEpFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleEpFromExcelTest<br>Parameters: 1, 1, 1, EQUILATERAL</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleEpFromExcelTest@626c44e7</td></tr>
+<tr>
+<td title='nextday.NextDayEpFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayEpFromExcelTest<br>Parameters: 1, 1, 2024, 02/01/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayEpFromExcelTest@59252cb6</td></tr>
+<tr>
+<td title='nextday.NextDayEpFromExcelTest.testNextDayBvaExcel()'><b>testNextDayBvaExcel</b><br>Test class: nextday.NextDayEpFromExcelTest<br>Parameters: 15, 1, 2024, 16/01/2024</td>
+<td></td>
+<td>0</td>
+<td>nextday.NextDayEpFromExcelTest@59252cb6</td></tr>
+<tr>
+<td title='triangle.TriangleEpFromExcelTest.testTriangleBvaExcel()'><b>testTriangleBvaExcel</b><br>Test class: triangle.TriangleEpFromExcelTest<br>Parameters: 4, 5, 5, ISOSCELES</td>
+<td></td>
+<td>0</td>
+<td>triangle.TriangleEpFromExcelTest@626c44e7</td></tr>
+</table><p>
+</body>
+</html>

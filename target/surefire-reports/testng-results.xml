@@ -1,0 +1,1435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="60" passed="60" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-04T17:39:03 ICT" name="Surefire suite" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1061">
+    <groups>
+    </groups>
+    <test started-at="2025-12-04T17:39:03 ICT" name="Surefire test" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1061">
+      <class name="triangle.TriangleEpFromExcelTest">
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleEpFromExcelTest@626c44e7]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[EQUILATERAL]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleEpFromExcelTest@626c44e7]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[EQUILATERAL]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleEpFromExcelTest@626c44e7]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[ISOSCELES]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleEpFromExcelTest@626c44e7]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[ISOSCELES]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleEpFromExcelTest@626c44e7]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[ISOSCELES]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleEpFromExcelTest@626c44e7]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[SCALENE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleEpFromExcelTest@626c44e7]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[SCALENE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleEpFromExcelTest@626c44e7]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[15]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[ISOSCELES]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleEpFromExcelTest@626c44e7]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[7]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[SCALENE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleEpFromExcelTest@626c44e7]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[7]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[12]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[SCALENE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+      </class> <!-- triangle.TriangleEpFromExcelTest -->
+      <class name="triangle.TriangleBvaFromExcelTest">
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[-1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[-1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[-1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1000]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleBvaFromExcelTest@3243b914]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+      </class> <!-- triangle.TriangleBvaFromExcelTest -->
+      <class name="nextday.NextDayEpFromExcelTest">
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayEpFromExcelTest@59252cb6]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[02/01/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayEpFromExcelTest@59252cb6]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[27]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2023]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[28/02/2023]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayEpFromExcelTest@59252cb6]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[15]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[16/01/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayEpFromExcelTest@59252cb6]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[28]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[29/02/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayEpFromExcelTest@59252cb6]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[27]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[28/02/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayEpFromExcelTest@59252cb6]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[31]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/04/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayEpFromExcelTest@59252cb6]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[31]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/06/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayEpFromExcelTest@59252cb6]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[02/03/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+      </class> <!-- nextday.NextDayEpFromExcelTest -->
+      <class name="triangle.TriangleDecFromExcelTest">
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleDecFromExcelTest@542e560f]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[ISOSCELES]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleDecFromExcelTest@542e560f]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+      </class> <!-- triangle.TriangleDecFromExcelTest -->
+      <class name="nextday.NextDayDecFromExcelTest">
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayDecFromExcelTest@6d9f7a80]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[31]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2023]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/01/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayDecFromExcelTest@6d9f7a80]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[31]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[1999]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/01/2000]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+      </class> <!-- nextday.NextDayDecFromExcelTest -->
+      <class name="triangle.TriangleCombFromExcelTest">
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleCombFromExcelTest@241e8ea6]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[INVALID]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+        <test-method signature="testTriangleBvaExcel(int,int,int,triangle.Triangle$TriangleType)[pri:0, instance:triangle.TriangleCombFromExcelTest@241e8ea6]" started-at="2025-12-04T17:39:04 ICT" name="testTriangleBvaExcel" data-provider="triangleBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[50]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[60]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[70]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[SCALENE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTriangleBvaExcel -->
+      </class> <!-- triangle.TriangleCombFromExcelTest -->
+      <class name="nextday.NextDayWhiteBoxTest">
+        <test-method signature="testInvalidDayGreaterThanDaysInMonth()[pri:0, instance:nextday.NextDayWhiteBoxTest@31d0e481]" started-at="2025-12-04T17:39:04 ICT" name="testInvalidDayGreaterThanDaysInMonth" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidDayGreaterThanDaysInMonth -->
+        <test-method signature="testInvalidDayLessThanOne()[pri:0, instance:nextday.NextDayWhiteBoxTest@31d0e481]" started-at="2025-12-04T17:39:04 ICT" name="testInvalidDayLessThanOne" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidDayLessThanOne -->
+        <test-method signature="testInvalidYearZero()[pri:0, instance:nextday.NextDayWhiteBoxTest@31d0e481]" started-at="2025-12-04T17:39:04 ICT" name="testInvalidYearZero" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidYearZero -->
+        <test-method signature="testLeapYearDivisibleBy400()[pri:0, instance:nextday.NextDayWhiteBoxTest@31d0e481]" started-at="2025-12-04T17:39:04 ICT" name="testLeapYearDivisibleBy400" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLeapYearDivisibleBy400 -->
+        <test-method signature="testNonLeapYearFebruaryEnd()[pri:0, instance:nextday.NextDayWhiteBoxTest@31d0e481]" started-at="2025-12-04T17:39:04 ICT" name="testNonLeapYearFebruaryEnd" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNonLeapYearFebruaryEnd -->
+        <test-method signature="testLeapYearDivisibleBy4Not100()[pri:0, instance:nextday.NextDayWhiteBoxTest@31d0e481]" started-at="2025-12-04T17:39:04 ICT" name="testLeapYearDivisibleBy4Not100" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLeapYearDivisibleBy4Not100 -->
+        <test-method signature="testYearDivisibleBy100ButNot400()[pri:0, instance:nextday.NextDayWhiteBoxTest@31d0e481]" started-at="2025-12-04T17:39:04 ICT" name="testYearDivisibleBy100ButNot400" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testYearDivisibleBy100ButNot400 -->
+      </class> <!-- nextday.NextDayWhiteBoxTest -->
+      <class name="nextday.NextDayBvaFromExcelTest">
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[32]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[31]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[29]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2023]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[30]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[15]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[10]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[13]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[31]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/02/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[30]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/05/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[30]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[9]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/10/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[30]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/07/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[30]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[11]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/12/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[29]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/03/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayBvaFromExcelTest@5669c5fb]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[28]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2023]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/03/2023]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+      </class> <!-- nextday.NextDayBvaFromExcelTest -->
+      <class name="nextday.NextDayCombFromExcelTest">
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayCombFromExcelTest@5ccbeb64]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[31]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[7]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/08/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+        <test-method signature="testNextDayBvaExcel(int,int,int,java.lang.String)[pri:0, instance:nextday.NextDayCombFromExcelTest@5ccbeb64]" started-at="2025-12-04T17:39:04 ICT" name="testNextDayBvaExcel" data-provider="nextDayBvaExcel" finished-at="2025-12-04T17:39:04 ICT" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[31]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[8]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2024]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[01/09/2024]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNextDayBvaExcel -->
+      </class> <!-- nextday.NextDayCombFromExcelTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
